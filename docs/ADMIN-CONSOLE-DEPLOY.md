@@ -77,7 +77,7 @@ O import map explicito fixa Stripe e Supabase. Nao usar `--no-verify-jwt` no adm
 npx supabase functions deploy admin-api
 npx supabase functions deploy call-ai
 npx supabase functions deploy stripe-webhook
-npx supabase functions deploy create-checkout-session
+npx supabase functions deploy create-credit-checkout
 ```
 
 ## Passo 5 - Teste de aceitacao
