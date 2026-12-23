@@ -11,70 +11,70 @@ const HOW_IT_WORKS = [
   {
     step: "01",
     title: "Conta sobre o seu negócio",
-    description: "Responde um chat rápido (menos de 3 minutos) com perguntas sobre seu nicho, público, produtos e objetivos.",
+    description: "Preencha um briefing guiado, em 5 etapas, sobre seu nicho, público, produtos e objetivos. O rascunho fica salvo.",
     icon: <Users className="w-6 h-6" />,
   },
   {
     step: "02",
     title: "A IA cria sua estratégia",
-    description: "Nossa IA analisa suas respostas e gera uma estratégia completa e personalizada — perfil de cliente, bio, calendário, plano de ação e mais.",
+    description: "A IA usa suas respostas para montar cada parte: perfil de cliente, bio, Stories, matriz de conteúdo, calendário e plano de ação. Você revisa e avança etapa por etapa.",
     icon: <Sparkles className="w-6 h-6" />,
   },
   {
     step: "03",
     title: "Execute e cresça",
-    description: "Você recebe um plano pronto para executar: o que postar, quando, como escrever a legenda e qual CTA usar.",
+    description: "Você sabe o que postar e quando. Escolha uma ideia e gere o roteiro com a legenda pronta para publicar.",
     icon: <TrendingUp className="w-6 h-6" />,
   },
 ];
 
 const FEATURES = [
   { icon: <Target className="w-6 h-6" />, title: "Perfil do Cliente Ideal", description: "Entenda profundamente quem é o seu cliente, o que ele sente, o que quer e como falar com ele." },
-  { icon: <Instagram className="w-6 h-6" />, title: "Bio Otimizada", description: "4 opções de bio personalizadas para o seu nicho, com CTA estratégico para converter visitantes em seguidores." },
+  { icon: <Instagram className="w-6 h-6" />, title: "Bio Otimizada", description: "3 opções de bio para o seu negócio, dentro do limite de 150 caracteres e com um próximo passo claro." },
   { icon: <BookOpen className="w-6 h-6" />, title: "Estratégia de Stories", description: "Plano de 7 dias de stories com objetivo, tipo de conteúdo e dicas de execução para cada dia da semana." },
-  { icon: <Calendar className="w-6 h-6" />, title: "Calendário de 30 Dias", description: "Cada dia com formato, tópico, legenda completa e hashtags. Chega de bloqueio criativo." },
-  { icon: <TrendingUp className="w-6 h-6" />, title: "Ideias de Monetização", description: "Estratégias de receita personalizadas para o seu nicho, com projeção de preços e como apresentar suas ofertas." },
+  { icon: <Calendar className="w-6 h-6" />, title: "Calendário de 30 Dias", description: "Cada dia com formato, tema, orientação de legenda e hashtags. O roteiro e a legenda pronta você gera para os conteúdos que escolher." },
+  { icon: <TrendingUp className="w-6 h-6" />, title: "Ideias de Monetização", description: "3 ideias de oferta ligadas ao seu negócio, com público, recursos necessários, riscos e o que validar antes de investir." },
   { icon: <Zap className="w-6 h-6" />, title: "Plano de Ação Semanal", description: "4 semanas de tarefas priorizadas, adaptadas ao seu nível de experiência no Instagram." },
 ];
 
 const PERSONAS = [
   {
-    emoji: "👤",
-    title: "Empreendedor",
-    description: "Você tem um negócio incrível mas não tem tempo para planejar o Instagram. O ThinkPost faz isso por você em minutos.",
-    cta: "Comece com 30 TPs grátis",
+    emoji: "🧰",
+    title: "Quem presta serviços",
+    description: "Você atende, vende e ainda cuida do Instagram. Tenha um plano ligado ao que você oferece e à sua rotina.",
+    cta: "Ideias para mostrar seu trabalho",
   },
   {
-    emoji: "📱",
-    title: "Social Media Manager",
-    description: "Você gerencia múltiplos clientes e precisa de eficiência. Entregue estratégias profissionais em fração do tempo.",
-    cta: "Pacotes a partir de R$39, sem assinatura",
+    emoji: "🏪",
+    title: "Quem tem um negócio local",
+    description: "Sua empresa depende da região e o perfil vive parado. Saiba o que publicar para ser lembrado por quem está perto.",
+    cta: "Comece com 30 TPs grátis",
     highlight: true,
   },
   {
-    emoji: "🏢",
-    title: "Agência de Marketing",
-    description: "Escale sua produção sem escalar sua equipe. Compre TPs conforme a demanda dos seus clientes.",
-    cta: "Pacote de 150 TPs por R$99",
+    emoji: "📦",
+    title: "Quem vende produtos",
+    description: "Você posta foto de produto e não sabe o que mais dizer. Receba temas que respondem dúvidas e apresentam sua oferta.",
+    cta: "Uma matriz com 25 ideias de conteúdo",
   },
 ];
 
 const FAQS = [
   {
     question: "Preciso ter conhecimento de marketing para usar?",
-    answer: "Não. O chat de onboarding guia você passo a passo com perguntas simples. Se você souber descrever o seu negócio, a IA cuida do resto.",
+    answer: "Não. O briefing guia você com perguntas sobre o seu negócio. Se você souber descrever o que vende e para quem, já consegue começar.",
   },
   {
     question: "A estratégia realmente é personalizada para o meu negócio?",
-    answer: "Sim. Cada estratégia é gerada a partir das suas respostas específicas — seu nicho, público, tom de voz, produtos e objetivos. Não usamos templates genéricos.",
+    answer: "Sim. Cada estratégia é gerada a partir das suas respostas: nicho, público, tom de voz, produtos e objetivos. Quanto mais detalhes você der, mais específica ela fica.",
   },
   {
     question: "Quanto tempo leva para gerar uma estratégia completa?",
-    answer: "O chat de inputs leva cerca de 3 minutos. A geração da estratégia pela IA leva mais 2-3 minutos. No total, em menos de 5 minutos você tem tudo pronto.",
+    answer: "Depende do quanto você detalha o briefing e revisa. A estratégia é gerada em 6 etapas e você confirma cada uma antes de seguir. As etapas concluídas ficam salvas, então dá para parar e continuar depois.",
   },
   {
     question: "Posso usar para mais de um perfil do Instagram?",
-    answer: "Sim. Você pode criar uma estratégia para cada perfil usando seus TPs, e todas ficam salvas no seu histórico.",
+    answer: "Por enquanto, cada conta atende um negócio. Você pode criar e salvar várias estratégias para ele, mas o app ainda não separa clientes ou marcas diferentes.",
   },
   {
     question: "Preciso pagar para começar?",
@@ -126,12 +126,12 @@ export default function Landing() {
             <span className="bg-gradient-to-r from-pink-500 via-purple-500 to-indigo-500 bg-clip-text text-transparent">
               de Instagram
             </span>
-            <br />em menos de 5 minutos
+            <br />feita para o seu negócio
           </h1>
 
           <p className="text-lg md:text-xl text-foreground/60 max-w-2xl mx-auto mb-10 leading-relaxed">
-            Para de perder horas tentando planejar o que postar. A IA do ThinkPost analisa
-            o seu negócio e entrega um plano de conteúdo completo, personalizado e pronto para executar.
+            Pare de perder horas tentando decidir o que postar. O ThinkPost usa as informações
+            do seu negócio para montar um plano de conteúdo personalizado, que você revisa e executa.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center mb-14">
@@ -152,7 +152,7 @@ export default function Landing() {
             {[
               { value: "7 seções", label: "de estratégia geradas" },
               { value: "30 dias", label: "de calendário editorial" },
-              { value: "< 5 min", label: "para gerar tudo" },
+              { value: "25 ideias", label: "na matriz de conteúdo" },
               { value: "100%", label: "personalizado para você" },
             ].map((s, i) => (
               <div key={i} className="text-center">
@@ -169,7 +169,7 @@ export default function Landing() {
         <div className="max-w-5xl mx-auto">
           <div className="text-center mb-14">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">Como funciona</h2>
-            <p className="text-foreground/60 max-w-xl mx-auto">Simples, rápido e sem complicação. Três passos para você ter uma estratégia profissional.</p>
+            <p className="text-foreground/60 max-w-xl mx-auto">Simples e sem complicação. Três passos para você ter uma estratégia profissional.</p>
           </div>
 
           <div className="grid md:grid-cols-3 gap-8">

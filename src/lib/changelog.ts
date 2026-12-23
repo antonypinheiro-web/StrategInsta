@@ -1,9 +1,13 @@
 // "Novidades" in the account menu. Newest first; plain language for users, one entry per release.
 export interface ChangelogEntry { version: string; date: string; items: string[] }
 
-export const APP_VERSION = '0.9.0';
+export const APP_VERSION = '0.9.1';
 
 export const CHANGELOG: ChangelogEntry[] = [
+  { version: '0.9.1', date: '2026-12-23', items: [
+    'A página inicial agora descreve com mais precisão o que cada parte da estratégia entrega.',
+    'Atualizações de segurança em componentes do app, incluindo a leitura de arquivos do Word.',
+  ] },
   { version: '0.9.0', date: '2026-11-16', items: [
     'A matriz ganhou a coluna "Oferta e venda" e passou a ter 25 ideias.',
     'O perfil de cliente agora diz o que observar para saber se o conteúdo está no caminho certo.',
